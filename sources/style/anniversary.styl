@@ -1,0 +1,586 @@
+.anniversary-modal
+    .content
+        width 640px
+        max-width calc(100vw - 32px)
+        max-height calc(100vh - 48px)
+        overflow-y auto
+        border 2px solid rgba(255, 190, 214, 0.25)
+        border-radius 18px
+        box-shadow 0 24px 60px rgba(0, 0, 0, 0.55)
+
+        .anniversary-eyebrow
+            font-size 12px
+            font-weight 900
+            letter-spacing 0.14em
+            text-transform uppercase
+            color #ff9ec4
+            margin-bottom 6px
+
+        .anniversary-title
+            font-family 'Amatic SC', 'Nunito', sans-serif
+            font-size 44px
+            line-height 1.05
+            font-weight 700
+            color #ffffff
+            margin 0 42px 10px 0
+
+        .anniversary-lead
+            font-size 15px
+            line-height 1.55
+            color rgba(255, 255, 255, 0.78)
+            margin 0 0 22px 0
+
+        .anniversary-cards
+            display grid
+            gap 12px
+
+        .anniversary-card
+            padding 16px 18px
+            border-radius 12px
+            background rgba(255, 255, 255, 0.05)
+            border 1px solid rgba(255, 255, 255, 0.1)
+
+            h3
+                margin 0 0 6px 0
+                font-size 17px
+                font-weight 900
+                color #ffd3a8
+
+            p
+                margin 0
+                font-size 15px
+                line-height 1.6
+                color rgba(255, 255, 255, 0.9)
+
+        .anniversary-divider
+            margin 24px 0 14px 0
+            font-size 12px
+            font-weight 900
+            letter-spacing 0.14em
+            text-transform uppercase
+            color #ffd3a8
+
+        .anniversary-letter
+            padding 18px 20px
+            border-radius 14px
+            background linear-gradient(145deg, rgba(255, 158, 196, 0.12), rgba(255, 211, 168, 0.08))
+            border 1px solid rgba(255, 190, 214, 0.25)
+
+            .letter-sub
+                font-size 12px
+                font-weight 700
+                letter-spacing 0.08em
+                text-transform uppercase
+                color rgba(255, 255, 255, 0.65)
+                margin-bottom 4px
+
+            h3
+                margin 0 0 10px 0
+                font-size 20px
+                font-weight 900
+                color #ffffff
+
+            p
+                margin 0 0 10px 0
+                font-size 15px
+                line-height 1.65
+                color rgba(255, 255, 255, 0.92)
+
+                &:last-child
+                    margin-bottom 0
+
+        .anniversary-photo-frame
+            display flex
+            flex-direction column
+            align-items center
+            justify-content center
+            min-height 210px
+            padding 18px
+            margin-bottom 16px
+            border-radius 14px
+            border 2px dashed rgba(255, 190, 214, 0.38)
+            background rgba(255, 255, 255, 0.04)
+            text-align center
+
+            img
+                max-width 100%
+                max-height 320px
+                border-radius 10px
+                object-fit cover
+                margin-bottom 10px
+
+            .photo-caption
+                font-size 14px
+                color rgba(255, 255, 255, 0.72)
+
+        .anniversary-actions
+            display flex
+            flex-wrap wrap
+            gap 10px
+            margin-top 14px
+
+        .anniversary-btn
+            display inline-flex
+            align-items center
+            justify-content center
+            padding 10px 18px
+            border-radius 999px
+            border 1px solid rgba(255, 190, 214, 0.45)
+            background rgba(255, 143, 184, 0.2)
+            color #ffffff
+            font-size 14px
+            font-weight 700
+            cursor pointer
+            transition background 0.2s, transform 0.15s
+
+            &:hover
+                background rgba(255, 143, 184, 0.38)
+                transform translateY(-1px)
+
+            &.is-secondary
+                background rgba(255, 255, 255, 0.08)
+                border-color rgba(255, 255, 255, 0.2)
+
+                &:hover
+                    background rgba(255, 255, 255, 0.16)
+
+        .anniversary-player
+            padding 18px
+            border-radius 14px
+            background rgba(255, 255, 255, 0.06)
+            border 1px solid rgba(255, 190, 214, 0.25)
+
+            .track-title
+                font-size 19px
+                font-weight 900
+                color #ffffff
+                margin-bottom 4px
+
+            .track-sub
+                font-size 14px
+                color rgba(255, 255, 255, 0.72)
+                margin-bottom 14px
+
+            .player-controls
+                display flex
+                flex-wrap wrap
+                align-items center
+                gap 12px
+
+            .volume-wrap
+                display flex
+                align-items center
+                gap 8px
+                margin-left auto
+                font-size 13px
+                color rgba(255, 255, 255, 0.8)
+
+                input[type="range"]
+                    width 110px
+                    accent-color #ff8fb8
+
+        .anniversary-timeline-grid
+            display grid
+            grid-template-columns repeat(auto-fill, minmax(168px, 1fr))
+            gap 12px
+            margin-bottom 22px
+
+        .anniversary-memory-card
+            display flex
+            flex-direction column
+            border-radius 12px
+            overflow hidden
+            background rgba(255, 255, 255, 0.06)
+            border 1px solid rgba(255, 190, 214, 0.2)
+            transition transform 0.16s, border-color 0.16s
+
+            &:hover
+                transform translateY(-2px)
+                border-color rgba(255, 158, 196, 0.55)
+
+            .memory-thumb
+                position relative
+                width 100%
+                aspect-ratio 4 / 3
+                background rgba(0, 0, 0, 0.25)
+                overflow hidden
+                display flex
+                align-items center
+                justify-content center
+
+                img
+                    width 100%
+                    height 100%
+                    object-fit cover
+                    display block
+                    cursor zoom-in
+
+                .memory-empty
+                    padding 12px
+                    text-align center
+                    font-size 12px
+                    color rgba(255, 255, 255, 0.55)
+
+                .memory-badge
+                    position absolute
+                    top 8px
+                    left 8px
+                    padding 3px 8px
+                    border-radius 999px
+                    background rgba(22, 16, 28, 0.82)
+                    border 1px solid rgba(255, 190, 214, 0.35)
+                    font-size 11px
+                    font-weight 900
+                    color #ffd3a8
+                    letter-spacing 0.04em
+
+            .memory-meta
+                padding 10px 11px 11px 11px
+                display flex
+                flex-direction column
+                gap 6px
+                flex 1
+
+                .memory-month
+                    font-size 13px
+                    font-weight 900
+                    color #ffffff
+
+                .memory-caption
+                    font-size 12px
+                    line-height 1.45
+                    color rgba(255, 255, 255, 0.78)
+
+                .memory-upload-btn
+                    margin-top auto
+                    align-self flex-start
+                    padding 4px 10px
+                    font-size 11px
+                    font-weight 700
+                    border-radius 999px
+                    border 1px solid rgba(255, 190, 214, 0.35)
+                    background rgba(255, 143, 184, 0.18)
+                    color #ffffff
+                    cursor pointer
+
+                    &:hover
+                        background rgba(255, 143, 184, 0.35)
+
+.anniversary-lightbox
+    position fixed
+    inset 0
+    z-index 9999
+    background rgba(10, 8, 14, 0.9)
+    display flex
+    flex-direction column
+    align-items center
+    justify-content center
+    padding 24px
+    gap 12px
+
+    img
+        max-width 92vw
+        max-height 78vh
+        border-radius 12px
+        box-shadow 0 20px 60px rgba(0, 0, 0, 0.7)
+        object-fit contain
+
+    .lightbox-caption
+        font-size 15px
+        color #ffffff
+        text-align center
+        max-width 580px
+
+    .lightbox-close
+        padding 8px 18px
+        border-radius 999px
+        border 1px solid rgba(255, 255, 255, 0.25)
+        background rgba(255, 255, 255, 0.12)
+        color #ffffff
+        font-weight 700
+        cursor pointer
+
+    .lightbox-nav
+        display flex
+        align-items center
+        gap 12px
+
+        button
+            padding 8px 16px
+            border-radius 999px
+            border 1px solid rgba(255, 190, 214, 0.35)
+            background rgba(255, 143, 184, 0.2)
+            color #ffffff
+            font-size 14px
+            font-weight 700
+            cursor pointer
+
+            &:hover
+                background rgba(255, 143, 184, 0.4)
+
+        .anniversary-filter-bar
+            display flex
+            flex-wrap wrap
+            gap 6px
+            margin-bottom 14px
+
+        .anniversary-pill
+            padding 5px 11px
+            border-radius 999px
+            border 1px solid rgba(255, 190, 214, 0.25)
+            background rgba(255, 255, 255, 0.06)
+            color rgba(255, 255, 255, 0.85)
+            font-size 12px
+            font-weight 700
+            cursor pointer
+            transition background 0.15s, border-color 0.15s
+
+            &:hover
+                background rgba(255, 143, 184, 0.2)
+
+            &.is-active
+                background rgba(255, 143, 184, 0.36)
+                border-color #ff9ec4
+                color #ffffff
+
+        .anniversary-photo-wall
+            display grid
+            grid-template-columns repeat(auto-fill, minmax(128px, 1fr))
+            gap 8px
+            margin-bottom 20px
+
+        .anniversary-photo-tile
+            position relative
+            aspect-ratio 1 / 1
+            border-radius 10px
+            overflow hidden
+            background rgba(0, 0, 0, 0.28)
+            border 1px solid rgba(255, 190, 214, 0.18)
+            cursor zoom-in
+
+            img
+                width 100%
+                height 100%
+                object-fit cover
+                display block
+                transition transform 0.2s
+
+            &:hover img
+                transform scale(1.04)
+
+            .tile-date
+                position absolute
+                left 6px
+                bottom 6px
+                padding 2px 6px
+                border-radius 6px
+                background rgba(16, 12, 22, 0.78)
+                color rgba(255, 255, 255, 0.88)
+                font-size 10px
+                font-weight 700
+
+.anniversary-video-frame
+    margin 16px 0 20px
+    border-radius 16px
+    overflow hidden
+    background #16101c
+    border 1px solid rgba(255, 255, 255, 0.12)
+    video
+        display block
+        width 100%
+        max-height 62vh
+        background #000
+
+.modals .modal.anniversary-modal.is-video.is-displayed
+    position fixed !important
+    top 0 !important
+    left 0 !important
+    right 0 !important
+    bottom 0 !important
+    width 100vw !important
+    height 100vh !important
+    display flex !important
+    align-items center !important
+    justify-content center !important
+    .content
+        width min(90vw, 1180px) !important
+        max-width 90vw !important
+        max-height 92vh !important
+        margin 0 auto !important
+        padding 24px !important
+        display flex
+        flex-direction column
+    .js-anniversary-body
+        display flex
+        flex-direction column
+        padding 0
+        width 100%
+    .anniversary-video-frame
+        margin 0
+        width 100%
+        flex 1 1 auto
+        display flex
+        align-items center
+        justify-content center
+        video
+            width 100%
+            max-height 82vh
+            object-fit contain
+
+.modals .modal.anniversary-modal.is-wishes.is-displayed
+    position fixed !important
+    top 0 !important
+    left 0 !important
+    right 0 !important
+    bottom 0 !important
+    width 100vw !important
+    height 100vh !important
+    display flex !important
+    align-items center !important
+    justify-content center !important
+    .content
+        width min(92vw, 1180px) !important
+        max-width 92vw !important
+        margin 0 auto !important
+
+.anniversary-wishes-grid
+    display flex
+    flex-direction row
+    gap 18px
+    overflow-x auto
+    padding 12px 4px 10px
+    margin-top 18px
+    scrollbar-width none
+    -ms-overflow-style none
+    user-select none
+    -webkit-user-select none
+    touch-action pan-x
+    cursor grab
+    &.is-dragging
+        cursor grabbing
+    &::-webkit-scrollbar
+        display none
+
+.anniversary-wish-card
+    flex 0 0 210px
+    display flex
+    flex-direction column
+    align-items center
+    text-align center
+    gap 12px
+    padding 10px 8px
+    background none
+    border none
+    box-shadow none
+    .wish-icon
+        width 68px
+        height 68px
+        border-radius 18px
+        display flex
+        align-items center
+        justify-content center
+        font-size 34px
+        background linear-gradient(145deg, #ff7aa2, #ffb380 55%, #8b3a62)
+        border 1px solid rgba(255, 255, 255, 0.35)
+        box-shadow 0 7px 0 #54223c, 0 12px 20px rgba(0, 0, 0, 0.45), inset 0 2px 4px rgba(255, 255, 255, 0.45)
+        text-shadow 0 3px 6px rgba(0, 0, 0, 0.45)
+        transform perspective(220px) rotateX(10deg)
+    .wish-body
+        h3
+            margin 0 0 6px
+            font-size 17px
+            color #ffd3a8
+        p
+            margin 0
+            font-size 14px
+            line-height 1.45
+            color rgba(255, 244, 234, 0.86)
+
+.modals .modal.anniversary-modal.is-book.is-displayed
+    position fixed !important
+    top 0 !important
+    left 0 !important
+    right 0 !important
+    bottom 0 !important
+    width 100vw !important
+    height 100vh !important
+    display flex !important
+    align-items center !important
+    justify-content center !important
+    .content
+        width min(92vw, 1080px) !important
+        max-width 92vw !important
+        max-height 88vh !important
+        margin 0 auto !important
+        background linear-gradient(160deg, #3a2338, #251c2c) !important
+        border 2px solid rgba(255, 179, 128, 0.35) !important
+        box-shadow 0 24px 60px rgba(0, 0, 0, 0.55) !important
+
+.anniversary-book-spread
+    display grid
+    grid-template-columns repeat(auto-fit, minmax(260px, 1fr))
+    gap 16px
+    margin-top 14px
+
+.book-page
+    padding 20px 18px
+    border-radius 14px
+    background #fff4ea
+    color #2c1e31
+    border 1px solid rgba(255, 179, 128, 0.55)
+    box-shadow inset 0 0 24px rgba(180, 120, 90, 0.14), 0 6px 16px rgba(0, 0, 0, 0.25)
+    .book-page-num
+        font-size 11px
+        font-weight 700
+        letter-spacing 0.12em
+        text-transform uppercase
+        color #9c4a6e
+        margin-bottom 6px
+    h3
+        margin 0 0 2px
+        font-size 19px
+        color #251c2c
+    .book-sub
+        font-size 12.5px
+        font-weight 700
+        color #7c4d6b
+        margin-bottom 12px
+    p
+        margin 0 0 10px
+        font-size 14px
+        line-height 1.55
+        color #3a293f
+        &:last-child
+            margin-bottom 0
+
+.book-editor-wrap
+    margin-top 14px
+    .book-editor
+        margin-top 10px
+        textarea
+            width 100%
+            padding 12px
+            border-radius 10px
+            border 1px solid rgba(255, 179, 128, 0.35)
+            background rgba(255, 244, 234, 0.95)
+            color #251c2c
+            font-family inherit
+            font-size 14px
+            line-height 1.5
+            resize vertical
+
+@media (pointer: coarse)
+    .anniversary-lightbox button
+        min-height 44px
+        min-width 44px
+
+.anniversary-lightbox
+    box-sizing border-box
+    overflow-y auto
+    padding calc(12px + env(safe-area-inset-top)) 12px calc(12px + env(safe-area-inset-bottom))
+    img
+        max-height 65vh
+        max-height 65dvh
+    .lightbox-nav
+        flex-wrap wrap
+        justify-content center

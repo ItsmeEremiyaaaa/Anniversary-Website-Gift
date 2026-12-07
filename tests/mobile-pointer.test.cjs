@@ -1,0 +1,12 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const handlers={};
+const context=vm.createContext({Events:class {trigger(){}},addEventListener(){},element:{addEventListener(name,callback){handlers[name]=callback}}});
+const source=fs.readFileSync(new URL('../sources/Game/Inputs/Pointer.js',`file://${__filename.replaceAll('\\','/')}`),'utf8').replace(/^import .*$/gm,'').replace('export class Pointer','class Pointer');
+vm.runInContext(source+'\nglobalThis.pointer=new Pointer(element);',context);
+vm.runInContext('pointer.upcomingTouches=[{clientX:0,clientY:0},{clientX:0,clientY:100}];pointer.update()',context);
+assert.equal(context.pointer.pinch.distance,100);
+context.pointer.upcomingDown=true;
+handlers.touchcancel();
+assert.equal(context.pointer.upcomingDown,false);
+assert.equal(context.pointer.upcomingTouches.length,0);
+console.log('Vertical pinch and touch cancellation pass.');

@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+Photos/
+backup-*/
+reference-source/
+*.log
+*.bak
+.DS_Store
